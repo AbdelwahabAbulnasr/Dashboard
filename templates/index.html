@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enterprise Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Enterprise Dashboard</h1>
+            <p class="subtitle">Step 5: Minimal Flask server verification</p>
+        </header>
+
+        <section class="card">
+            <h2>Server Status: <span class="badge success">Active</span></h2>
+            <p>The Flask application is running and connected to SQLite.</p>
+            <div class="endpoint-box">
+                <span class="method">GET</span>
+                <code>/api/sales</code>
+                <a href="/api/sales" target="_blank" class="btn">View JSON in Browser &rarr;</a>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Next Up: Step 6</h2>
+            <p>Load amCharts 5 in <code>static/js/</code> and render the first chart consuming <code>/api/sales</code>.</p>
+        </section>
+    </div>
+</body>
+</html>
